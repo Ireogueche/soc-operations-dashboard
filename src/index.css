@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;min-height:100vh;background:#080e17}
+button{font:inherit}
+::selection{background:#1b7882;color:#fff}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:#080e17}
+::-webkit-scrollbar-thumb{background:#294354;border-radius:8px}
