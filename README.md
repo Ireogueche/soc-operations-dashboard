@@ -78,14 +78,6 @@ It is designed as a practical learning and demonstration environment for defensi
 
 </div>
 
-### Animated Technology Orbit
-
-<div align="center">
-
-<img src="./assets/tech-orbit.svg" width="100%" alt="Animated AEGIS technology orbit showing React, TypeScript, Python, FastAPI, SQLite and Vite"/>
-
-</div>
-
 ## 🏗️ Architecture
 
 ```text
